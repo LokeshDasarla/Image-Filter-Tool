@@ -5,4 +5,5 @@ image = Image.open(input_path).convert("L")
 sharpened_image = image.filter(ImageFilter.SHARPEN)
 sharpened_image.save(output_path)
 print(f" Black&White image saved at: {output_path}")
-print("Under25\nUsername:e/luckyasthete")
+print("ImageFilterTool\nUsername:lokeshdasarla")
+
