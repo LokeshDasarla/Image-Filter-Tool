@@ -28,3 +28,16 @@ This tool takes an input image, converts it to grayscale (black & white), applie
 1. Install Pillow if not already installed:
    ```bash
    pip install Pillow
+
+2. Run the script:
+   ```bash
+   python imagefilter_tool.py
+   ```
+
+3. Output will be saved as `output_bw1.jpg` in the same directory.
+
+## 🚀 Future Enhancements
+
+- Add support for batch processing
+- Include more filters (blur, emboss, edge detection)
+- GUI interface for easier use
